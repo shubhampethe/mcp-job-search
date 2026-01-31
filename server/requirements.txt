@@ -1,0 +1,9 @@
+streamlit
+openai 
+pymupdf 
+python-dotenv
+apify-client
+fastapi
+uvicorn[standard]
+mcp
+python-multipart
